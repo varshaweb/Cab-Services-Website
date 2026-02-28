@@ -1,0 +1,1254 @@
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Cab Services</title>
+<!-- Favicon -->
+<link rel="icon" type="image/png" sizes="32x32" href="images/favicon.png">
+<link rel="shortcut icon" href="images/favicon.png">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Font -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- Icons -->
+
+<link rel="stylesheet"href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
+<link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+<!-- ================= TOP BAR ================= -->
+<div class="dcs-topbar">
+  <span id="dcs-topbar-text">Affordable outstation rides near you</span>
+</div>
+
+<!-- ================= HEADER ================= -->
+<header class="dcs-header">
+  <div class="dcs-wrapper">
+
+    <!-- LOGO + TEXT -->
+    <a href="#home" class="dcs-logo">
+      
+      <div class="dcs-brand">
+        <span class="dcs-brand-main"></span>
+        <span class="dcs-brand-sub">Cab Services</span>
+      </div>
+    </a>
+
+    <!-- NAV -->
+    <nav class="dcs-nav" id="dcsNav">
+      <a href="#book-cab">Book A Cab</a>
+      <a href="#cab-services">Cab Services</a>
+      <a href="#happy-clients">Happy Customers</a>
+      <a href="#contact">Contact Us</a>
+    </nav>
+
+    <!-- CALL BUTTON -->
+    <a href="tel:+919836835587" class="dcs-call">
+  <i class="fa-solid fa-phone"></i> Call Now
+</a>
+
+    <!-- MOBILE TOGGLE -->
+    <div class="dcs-toggle" id="dcsToggle">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+  </div>
+</header>
+
+
+
+
+
+
+
+<!-- ===== HERO SECTION ===== -->
+<section class="hero-cab">
+  <div class="hero-overlay"></div>
+
+  <div class="hero-container">
+
+    <!-- LEFT CONTENT -->
+    <div class="hero-content">
+
+      <h1>
+        Book Cab Service For <br>
+        <span>Family Function</span>
+      </h1>
+
+      <div class="hero-line"></div>
+
+      <p>
+        Ready To Hit The Road?<br>
+        Get Your Ride In Just <b>10 Minutes</b>
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#" class="btn-primary openBookingModal">
+          <i class="fa-solid fa-car"></i> BOOK A CAR
+        </a>
+<div class="reach-card openBookingModal"></div>
+
+        <button class="btn-secondary" id="openFeedback">
+          <i class="fa-solid fa-comment-dots"></i> SHARE YOUR FEEDBACK
+        </button>
+      </div>
+
+    </div>
+
+    <!-- RIGHT FORM -->
+    <div class="hero-form">
+      <h3>Get A Car With Driver</h3>
+      <p>We’ll be at your doorstep in 10 minutes!</p>
+
+      <form method="POST" action="book.php" id="carForm">
+  <div class="form-row">
+    <div>
+      <label>Full Name</label>
+      <input type="text" name="full_name" placeholder="Enter Your Name" required>
+    </div>
+    <div>
+      <label>Contact No.</label>
+      <input type="tel" name="contact_no" placeholder="+917836837096" required>
+    </div>
+  </div>
+
+  <div class="form-row">
+    <div>
+      <label>Pickup Location</label>
+      <input type="text" name="pickup" placeholder="Ex- New Delhi" required>
+    </div>
+    <div>
+      <label>Drop Location</label>
+      <input type="text" name="drop" placeholder="Ex- Mumbai" required>
+    </div>
+  </div>
+
+  <div class="form-row">
+    <div>
+      <label>Select Date</label>
+      <input type="date" name="date" required>
+    </div>
+    <div>
+      <label>Select Vehicle</label>
+      <select name="vehicle" required>
+        <option>Dzire / Aura</option>
+        <option>Ertiga</option>
+        <option>Innova Crysta</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="form-radio">
+    <label><input type="radio" name="trip" value="Outstation Travel" required> Outstation Travel</label>
+    <label><input type="radio" name="trip" value="One Way"> One Way</label>
+    <label><input type="radio" name="trip" value="Round Trip"> Round Trip</label>
+  </div>
+
+  <button type="submit">
+    <i class="fa-solid fa-car"></i> Book A Car
+  </button>
+</form>
+  </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ===== FEEDBACK MODAL ===== -->
+<div class="feedback-modal" id="feedbackModal">
+
+  <div class="feedback-box">
+
+    <span class="close-modal" id="closeFeedback">&times;</span>
+
+    <h2>We Value Your Feedback</h2>
+    <p>Please take a moment to share your thoughts.</p>
+
+    <form>
+
+      <div class="feedback-row">
+        <input type="text" placeholder="Full Name">
+        <input type="tel" placeholder="Contact No.">
+      </div>
+
+      <div class="feedback-row">
+        <input type="text" placeholder="Driver’s Name (optional)">
+        <select>
+          <option>Select Rating</option>
+          <option> 1</option>
+          <option> 2</option>
+          <option> 3</option>
+          <option> 4</option>
+          <option> 5</option>
+        </select>
+      </div>
+
+      <textarea placeholder="Write your feedback..." rows="4"></textarea>
+
+      <button type="submit" class="feedback-submit">
+        Submit Feedback
+      </button>
+
+    </form>
+
+  </div>
+</div>
+
+
+<section class="dcs-cab-section" id="book-cab">
+  <div class="dcs-cab-container">
+
+    <div class="dcs-cab-head">
+      <span class="dcs-cab-tag">From City Rides To Outstation Trips</span>
+      <h2>Cabs For Every Destination, Anytime</h2>
+    </div>
+
+    <div class="dcs-cab-grid">
+
+      <!-- Dzire -->
+      <div class="dcs-cab-card">
+        <div class="dcs-cab-img">
+          <span class="dcs-rating">4.9 ★</span>
+          <img src="images/car1.webp">
+        </div>
+        <h3>Dzire / Aura</h3>
+        <ul>
+          <li>Comfortable trips with small families.</li>
+          <li>Excluding Toll Tax, parking & driver charges.</li>
+        </ul>
+        <div class="dcs-price">₹11 <span>/KM</span> <span class="dcs-est">*Estimated</span></div>
+
+<a href="#" class="dcs-btn openBookingModal">📞 BOOK NOW</a>
+<div class="reach-card openBookingModal"></div>
+      </div>
+
+      <!-- Ertiga -->
+      <div class="dcs-cab-card">
+        <div class="dcs-cab-img">
+          <span class="dcs-rating">4.9 ★</span>
+          <img src="images/car2.webp">
+        </div>
+        <h3>Suzuki Ertiga</h3>
+        <ul>
+          <li>Premium trips with large families</li>
+          <li>Excluding Toll Tax, parking & driver charges.</li>
+        </ul>
+        <div class="dcs-price">₹13 <span>/KM</span> <span class="dcs-est">*Estimated</span></div>
+        
+<a href="#" class="dcs-btn openBookingModal">📞 BOOK NOW</a>
+<div class="reach-card openBookingModal"></div>
+      </div>
+
+      <!-- Crysta -->
+      <div class="dcs-cab-card">
+        <div class="dcs-cab-img">
+          <span class="dcs-rating">4.3 ★</span>
+          <img src="images/car3.webp">
+        </div>
+        <h3>Innova Crysta</h3>
+        <ul>
+          <li>Premium cab for 6 - 7 people</li>
+          <li>Excluding Toll Tax, parking & driver charges.</li>
+        </ul>
+        <div class="dcs-price">₹18 <span>/KM</span> <span class="dcs-est">*Estimated</span></div>
+        
+<a href="#" class="dcs-btn openBookingModal">📞 BOOK NOW</a>
+<div class="reach-card openBookingModal"></div>
+      </div>
+
+      <!-- Hycross -->
+      <div class="dcs-cab-card">
+        <div class="dcs-cab-img">
+          <span class="dcs-rating">4.3 ★</span>
+          <img src="images/car4.webp">
+        </div>
+        <h3>Innova Hycross</h3>
+        <ul>
+          <li>Premium cab for 6 - 7 people</li>
+          <li>Excluding Toll Tax, parking & driver charges.</li>
+        </ul>
+        <div class="dcs-price">₹20 <span>/KM</span> <span class="dcs-est">*Estimated</span></div>
+        
+<a href="#" class="dcs-btn openBookingModal">📞 BOOK NOW</a>
+<div class="reach-card openBookingModal"></div>
+      </div>
+
+      <!-- Hatchback -->
+      <div class="dcs-cab-card">
+        <div class="dcs-cab-img">
+          <span class="dcs-rating">4.8 ★</span>
+          <img src="images/car5.webp">
+        </div>
+        <h3>Hatchback</h3>
+        <ul>
+          <li>Budget trips over short distances</li>
+          <li>Excluding Toll Tax, parking & driver charges.</li>
+        </ul>
+        <div class="dcs-price">₹10 <span>/KM</span> <span class="dcs-est">*Estimated</span></div>
+        
+<a href="#" class="dcs-btn openBookingModal">📞 BOOK NOW</a>
+<div class="reach-card openBookingModal"></div>
+      </div>
+
+      <!-- Luxury -->
+      <div class="dcs-cab-card">
+        <div class="dcs-cab-img">
+          <span class="dcs-rating">5.0 ★</span>
+          <img src="images/car6.webp">
+        </div>
+        <h3>Luxury Car (BMW / Audi / Mercedes)</h3>
+        <ul>
+          <li>Premium segment cars for business & personal travel</li>
+          <li>Spacious interiors with premium comfort</li>
+          <li>Excluding Toll Tax, parking & driver charges.</li>
+        </ul>
+        <div class="dcs-price">₹99 <span>/KM</span> <span class="dcs-est">*Estimated</span></div>
+        
+<a href="#" class="dcs-btn openBookingModal">📞 BOOK NOW</a>
+<div class="reach-card openBookingModal"></div>
+      </div>
+
+      <!-- Tempo -->
+      <div class="dcs-cab-card">
+        <div class="dcs-cab-img">
+          <span class="dcs-rating">5.0 ★</span>
+          <img src="images/car7.webp">
+        </div>
+        <h3>Tempo Traveller</h3>
+        <ul>
+          <li>12 & 16 Seater available</li>
+          <li>Comfortable trips for groups & families</li>
+          <li>Excluding Toll Tax, parking & driver charges.</li>
+        </ul>
+        <div class="dcs-price">₹23 <span>/KM</span> <span class="dcs-est">*Estimated</span></div>
+        
+<a href="#" class="dcs-btn openBookingModal">📞 BOOK NOW</a>
+<div class="reach-card openBookingModal"></div>
+      </div>
+
+      <!-- Urbania -->
+      <div class="dcs-cab-card">
+        <div class="dcs-cab-img">
+          <span class="dcs-rating">4.9 ★</span>
+          <img src="images/car8.webp">
+        </div>
+        <h3>Force Urbania</h3>
+        <ul>
+          <li>12 & 16 Seater available</li>
+          <li>Premium trips with large families</li>
+          <li>Excluding Toll Tax, parking & driver charges.</li>
+        </ul>
+        <div class="dcs-price">₹28 <span>/KM</span> <span class="dcs-est">*Estimated</span></div>
+        
+<a href="#" class="dcs-btn openBookingModal">📞 BOOK NOW</a>
+<div class="reach-card openBookingModal"></div>
+      </div>
+
+      <!-- BIG BUS SECTION -->
+      <div class="dcs-cab-card dcs-big">
+        <div class="dcs-cab-img">
+          <span class="dcs-rating">4.8 ★</span>
+          <img src="images/car9.webp">
+        </div>
+        <div>
+          <h3>Mini & Luxury Bus</h3>
+          <ul>
+            <li>Premium luxury buses for group & corporate travel</li>
+            <li>Equipped with AC, music system & LED screens</li>
+            <li>Perfect for weddings, tours & long journeys</li>
+            <li>Excluding Toll Tax, parking & driver charges.</li>
+          </ul>
+          <div class="dcs-price">
+            Starting From ₹35 <span>/KM</span>
+            <span class="dcs-est">*Estimated</span>
+          </div>
+          
+<a href="#" class="dcs-btn openBookingModal">📞 BOOK NOW</a>
+<div class="reach-card openBookingModal"></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<section class="banner-section">
+  <div class="banner-content">
+    <h1>Book Smart, Ride Smooth</h1>
+    <p>
+      Skip The Last-Minute Rush! Book Your Ride With City Yatra Today
+      And Enjoy A Smooth, Comfortable Journey— Anytime With Our 24/7
+      Booking Platform.
+    </p>
+    <a href="#" class="dcs-btn openBookingModal"> Book Car Now</a>
+<div class="reach-card openBookingModal"></div>
+  </div>
+</section>
+
+<!-- ===== BOOKING MODAL ===== -->
+<div class="booking-modal" id="bookingModal">
+
+  <div class="booking-overlay"></div>
+
+  <div class="booking-box">
+
+    <span class="booking-close" id="closeBooking">&times;</span>
+
+    <h2>Get A Car With Driver</h2>
+    <p>Book your ride in just 10 minutes</p>
+
+    <form>
+
+      <div class="form-row">
+        <input type="text" placeholder="Enter Your Name">
+        <input type="tel" placeholder="+91 - 98765 XXXXX">
+      </div>
+
+      <div class="form-row">
+        <input type="text" placeholder="Pickup Location">
+        <input type="text" placeholder="Drop Location">
+      </div>
+
+      <div class="form-row">
+        <input type="date">
+        <select>
+          <option>Select Vehicle</option>
+          <option>Dzire</option>
+          <option>Aura</option>
+          <option>Ertiga</option>
+        </select>
+      </div>
+
+      <div class="trip-options">
+        <label><input type="radio" name="trip"> Outstation</label>
+        <label><input type="radio" name="trip"> One Way</label>
+        <label><input type="radio" name="trip"> Round Trip</label>
+      </div>
+
+      <button type="submit" class="book-btn">
+         Book A Car
+      </button>
+
+    </form>
+
+  </div>
+</div>
+
+<!-- fare section -->
+<section class="fare-section">
+
+  <div class="fare-container">
+
+    <div class="fare-header">
+      <h2>Taxi Fare <span>Packages</span></h2>
+      <p>Affordable pricing with premium comfort & verified drivers</p>
+    </div>
+
+    <!-- Top Buttons -->
+    <div class="fare-tabs">
+      <button class="tour-btn active">Delhi Tour</button>
+      <button class="tour-btn">Delhi to Mathura</button>
+      <button class="tour-btn">Delhi to Khatu Shyam</button>
+      <button class="tour-btn">Delhi to Haridwar</button>
+      <button class="tour-btn">Delhi to Agra</button>
+      <button class="tour-btn">Delhi to Jaipur</button>
+    </div>
+
+    <!-- Cards -->
+    <div class="fare-grid">
+
+      <!-- Card 1 -->
+      <div class="fare-card">
+        <div class="rating-badge"> 4.9</div>
+
+        <div class="car-img">
+          <img src="images/cab1.webp" alt="Dzire">
+        </div>
+
+        <h3>Dzire With Carrier</h3>
+
+        <ul>
+          <li>✔ Comfortable small families</li>
+          <li>✔ Toll Tax & Driver Included</li>
+          <li>✔ Only Parking Extra</li>
+          <li>✔ Same Day Round Trip</li>
+        </ul>
+
+        <div class="price">
+          ₹6000 <span>/Only</span>
+        </div>
+
+       
+<a href="#" class="dcs-btn openBookingModal">📞 BOOK NOW</a>
+<div class="reach-card openBookingModal"></div>
+      </div>
+
+
+      <!-- Card 2 -->
+      <div class="fare-card">
+        <div class="rating-badge"> 4.9</div>
+
+        <div class="car-img">
+          <img src="images/cab2.webp" alt="Ertiga">
+        </div>
+
+        <h3>Ertiga With Carrier</h3>
+
+        <ul>
+          <li>✔ Premium large families</li>
+          <li>✔ Toll Tax & Driver Included</li>
+          <li>✔ Only Parking Extra</li>
+          <li>✔ Same Day Round Trip</li>
+        </ul>
+
+        <div class="price">
+          ₹7500 <span>/Only</span>
+        </div>
+
+        
+<a href="#" class="dcs-btn openBookingModal">📞 BOOK NOW</a>
+<div class="reach-card openBookingModal"></div>
+      </div>
+
+
+      <!-- Card 3 -->
+      <div class="fare-card">
+        <div class="rating-badge"> 4.3</div>
+
+        <div class="car-img">
+          <img src="images/cab3.webp" alt="Crysta">
+        </div>
+
+        <h3>Crysta With Carrier</h3>
+
+        <ul>
+          <li>✔ Premium cab 6-7 people</li>
+          <li>✔ Toll Tax & Driver Included</li>
+          <li>✔ Only Parking Extra</li>
+          <li>✔ Same Day Round Trip</li>
+        </ul>
+
+        <div class="price">
+          ₹9000 <span>/Only</span>
+        </div>
+
+       
+<a href="#" class="dcs-btn openBookingModal">📞 BOOK NOW</a>
+<div class="reach-card openBookingModal"></div>
+      </div>
+
+
+      <!-- Card 4 -->
+      <div class="fare-card">
+        <div class="rating-badge"> 4.3</div>
+
+        <div class="car-img">
+          <img src="images/cab4.webp" alt="Hycross">
+        </div>
+
+        <h3>Innova Hycross</h3>
+
+        <ul>
+          <li>✔ Premium cab 6-7 people</li>
+          <li>✔ Toll Tax & Driver Included</li>
+          <li>✔ Only Parking Extra</li>
+          <li>✔ Same Day Round Trip</li>
+        </ul>
+
+        <div class="price">
+          ₹10000 <span>/Only</span>
+        </div>
+
+        
+<a href="#" class="dcs-btn openBookingModal">📞 BOOK NOW</a>
+<div class="reach-card openBookingModal"></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- cab services -->
+
+<section class="cab-services-section" id="cab-services">
+
+  <div class="cab-container">
+
+    <div class="cab-heading">
+      <span>Cabs For Every Occasion</span>
+      <h2>Plan Your Travel With Us</h2>
+    </div>
+
+    <div class="cab-grid">
+
+      <!-- Card 1 -->
+      <div class="cab-card">
+        <div class="cab-img">
+          <img src="images/ocas1.webp" alt="">
+        </div>
+
+        <div class="cab-content">
+          <h3>Outstation Rides</h3>
+          <p>Travel to far-off cities comfortably with our trusted cab service.</p>
+
+          <div class="cab-buttons">
+            
+<a href="#" class="dcs-btn openBookingModal">📞 BOOK NOW</a>
+<div class="reach-card openBookingModal"></div>
+            <a href="https://wa.me/+91783683" class="whatsapp-btn" target="_blank">
+              WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- Card 2 -->
+      <div class="cab-card">
+        <div class="cab-img">
+          <img src="images/ocas2.webp" alt="">
+        </div>
+
+        <div class="cab-content">
+          <h3>Tour Package</h3>
+          <p>Discover exciting places with our specially designed travel packages.</p>
+
+          <div class="cab-buttons">
+            
+<a href="#" class="dcs-btn openBookingModal">📞 BOOK NOW</a>
+<div class="reach-card openBookingModal"></div>
+            <a href="https://wa.me/+91783683" class="whatsapp-btn" target="_blank">
+              WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- Card 3 -->
+      <div class="cab-card">
+        <div class="cab-img">
+          <img src="images/ocas3.webp" alt="">
+        </div>
+
+        <div class="cab-content">
+          <h3>Corporate Travel</h3>
+          <p>Make business trips smooth and stress-free with our cab service.</p>
+
+          <div class="cab-buttons">
+            
+<a href="#" class="dcs-btn openBookingModal">📞 BOOK NOW</a>
+<div class="reach-card openBookingModal"></div>
+            <a href="https://wa.me/+917836836" class="whatsapp-btn" target="_blank">
+              WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- Card 4 -->
+      <div class="cab-card">
+        <div class="cab-img">
+          <img src="images/ocas4.webp" alt="">
+        </div>
+
+        <div class="cab-content">
+          <h3>Airport Pick & Drop</h3>
+          <p>Enjoy on-time pick-up and drop-off for a worry-free airport journey.</p>
+
+          <div class="cab-buttons">
+           
+<a href="#" class="dcs-btn openBookingModal">📞 BOOK NOW</a>
+<div class="reach-card openBookingModal"></div>
+            <a href="https://wa.me/+917836896" class="whatsapp-btn" target="_blank">
+              WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- our reach -->
+
+<section class="reach-section" id="reach">
+
+  <div class="reach-container">
+
+    <div class="reach-heading">
+      <span>Our Reach</span>
+      <h2>Serving Across These Cities</h2>
+      <p>Click your destination & book your ride instantly</p>
+    </div>
+
+    <div class="reach-grid">
+
+      <!-- CARD -->
+      <div class="reach-card openBookingModal">
+        <img src="images/Mumbai.webp" alt="">
+        <div class="reach-overlay">
+          <h3>Delhi To Mumbai</h3>
+        </div>
+      </div>
+
+      <div class="reach-card openBookingModal">
+        <img src="images/Jaipur.webp" alt="">
+        <div class="reach-overlay">
+          <h3>Delhi To Jaipur</h3>
+        </div>
+      </div>
+
+      <div class="reach-card openBookingModal">
+        <img src="images/Agra.webp" alt="">
+        <div class="reach-overlay">
+          <h3>Delhi To Agra</h3>
+        </div>
+      </div>
+
+      <div class="reach-card openBookingModal">
+        <img src="images/Puna.webp" alt="">
+        <div class="reach-overlay">
+          <h3>Delhi To Pune</h3>
+        </div>
+      </div>
+
+      <div class="reach-card openBookingModal">
+        <img src="images/Dehradun.webp" alt="">
+        <div class="reach-overlay">
+          <h3>Delhi To Dehradun</h3>
+        </div>
+      </div>
+
+      <div class="reach-card openBookingModal">
+        <img src="images/Chandigarh.webp" alt="">
+        <div class="reach-overlay">
+          <h3>Delhi To Chandigarh</h3>
+        </div>
+      </div>
+
+      <div class="reach-card openBookingModal">
+        <img src="images/Lucknow.webp" alt="">
+        <div class="reach-overlay">
+          <h3>Delhi To Lucknow</h3>
+        </div>
+      </div>
+
+      <div class="reach-card openBookingModal">
+        <img src="images/Chennai.webp" alt="">
+        <div class="reach-overlay">
+          <h3>Delhi To Chennai</h3>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- why choose us -->
+
+<section class="why-choose">
+  <div class="overlay"></div>
+
+  <div class="container">
+    <h2 class="section-title">Why Choose Delhi Cab Services?</h2>
+    <p class="section-subtitle">
+      Experience comfort, reliability, and transparency with every ride.
+    </p>
+
+    <div class="features-grid">
+
+      <div class="feature-card">
+        <div class="icon-box">
+          <i class="fas fa-shield-alt"></i>
+        </div>
+        <h3>Safe & Secure</h3>
+        <p>Travel worry-free with verified drivers and well-maintained vehicles.</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="icon-box">
+          <i class="fas fa-tags"></i>
+        </div>
+        <h3>Transparent Pricing</h3>
+        <p>No hidden charges. What you see is exactly what you pay.</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="icon-box">
+          <i class="fas fa-mobile-alt"></i>
+        </div>
+        <h3>Easy Booking</h3>
+        <p>Book your cab in seconds through our simple booking system.</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="icon-box">
+          <i class="fas fa-clock"></i>
+        </div>
+        <h3>24/7 Support</h3>
+        <p>Our team is always available to assist you anytime, anywhere.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- cab pricing -->
+
+
+<!-- happy cutomer -->
+
+<section id="happy-clients" class="testimonial-section">
+  <div class="testimonial-container">
+
+    <div class="testimonial-header">
+      <span class="tag">Happy Clients</span>
+      <h2>What Our Customers Say</h2>
+      <p>Real experiences from our valued travellers</p>
+    </div>
+
+    <div class="testimonial-wrapper">
+      <div class="testimonial-track" id="testimonialTrack">
+
+        <!-- CARD 1 -->
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>
+            Booked a cab from Delhi to Jaipur. Driver was polite and car was very clean.
+          </p>
+          <div class="client">
+            <img src="https://randomuser.me/api/portraits/men/32.jpg">
+            <div>
+              <h4>Rohit Sharma</h4>
+              <span>Delhi</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>
+            One-way cab service was amazing. Smooth ride and best pricing.
+          </p>
+          <div class="client">
+            <img src="https://randomuser.me/api/portraits/men/45.jpg">
+            <div>
+              <h4>Amit Patel</h4>
+              <span>Ahmedabad</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 3 -->
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>
+            I regularly use City Yatra for airport transfers. Always on time.
+          </p>
+          <div class="client">
+            <img src="https://randomuser.me/api/portraits/women/65.jpg">
+            <div>
+              <h4>Neha Verma</h4>
+              <span>Mumbai</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>
+            One-way cab service was amazing. Smooth ride and best pricing.
+          </p>
+          <div class="client">
+            <img src="https://randomuser.me/api/portraits/men/45.jpg">
+            <div>
+              <h4>Amit Patel</h4>
+              <span>Ahmedabad</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>
+            One-way cab service was amazing. Smooth ride and best pricing.
+          </p>
+          <div class="client">
+            <img src="https://randomuser.me/api/portraits/men/45.jpg">
+            <div>
+              <h4>Amit Patel</h4>
+              <span>Ahmedabad</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>
+            One-way cab service was amazing. Smooth ride and best pricing.
+          </p>
+          <div class="client">
+            <img src="https://randomuser.me/api/portraits/men/45.jpg">
+            <div>
+              <h4>Amit Patel</h4>
+              <span>Ahmedabad</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    
+
+    <!-- DOTS -->
+    <div class="testimonial-dots" id="testimonialDots">
+      <span class="dot active"></span>
+      <span class="dot"></span>
+      <span class="dot"></span>
+    </div>
+
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+<!-- ================= FOOTER ================= -->
+<footer class="dcs-footer">
+  <div class="dcs-footer-container">
+
+    <!-- Reach Us -->
+    <div class="dcs-footer-col" id="contact">
+      <h4>Reach Us</h4>
+
+      <div class="dcs-footer-item">
+        <span class="dcs-icon-circle">
+          <i class="fa-solid fa-phone"></i>
+        </span>
+        <div>
+          <strong>PHONE</strong>
+          <p><a href="tel:+917836837096">+917788959088</a></p>
+        </div>
+      </div>
+
+      <div class="dcs-footer-item">
+        <span class="dcs-icon-circle">
+          <i class="fa-solid fa-envelope"></i>
+        </span>
+        <div>
+          <strong>EMAIL US</strong>
+          <p><a href="mailto:Bpk1392@gmail.com">hloo@gmail.com</a></p>
+        </div>
+      </div>
+
+      <div class="dcs-footer-social">
+  <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+  <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+  <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+  <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+</div>
+    </div>
+
+    
+
+
+    <!-- Car Types -->
+    <div class="dcs-footer-col">
+      <h4>Car Types</h4>
+      <ul>
+  <li><a href="#" class="openBookingModal" data-car="Dzire / Aura">Dzire / Aura</a></li>
+<li><a href="#" class="openBookingModal" data-car="Suzuki Ertiga">Suzuki Ertiga</a></li>
+<li><a href="#" class="openBookingModal" data-car="Innova Crysta">Innova Crysta</a></li>
+<li><a href="#" class="openBookingModal" data-car="Tempo Traveller">Tempo Traveller</a></li>
+<li><a href="#" class="openBookingModal" data-car="Force Urbania">Force Urbania</a></li>
+<li><a href="#" class="openBookingModal" data-car="Hatchback">Hatchback</a></li>
+<li><a href="#" class="openBookingModal" data-car="Luxury Cars">Luxury Cars</a></li>
+</ul>
+
+    </div>
+
+    <!-- Intercity Routes -->
+    <div class="dcs-footer-col">
+      <h4>Intercity Routes</h4>
+      <ul>
+  <li><a href="#" class="openBookingModal" data-route="Delhi To Mumbai">Delhi To Mumbai</a></li>
+<li><a href="#" class="openBookingModal" data-route="Delhi To Agra">Delhi To Agra</a></li>
+<li><a href="#" class="openBookingModal" data-route="Delhi To Pune">Delhi To Pune</a></li>
+<li><a href="#" class="openBookingModal" data-route="Delhi NCR To Jaipur">Delhi NCR To Jaipur</a></li>
+<li><a href="#" class="openBookingModal" data-route="Delhi To Jaipur">Delhi To Jaipur</a></li>
+<li><a href="#" class="openBookingModal" data-route="Any Other City">Any Other City</a></li>
+</ul>
+
+    </div>
+
+    <!-- Locate Us -->
+    <div class="dcs-footer-col">
+      <h4>Locate Us</h4>
+
+      <div class="dcs-footer-item">
+        <span class="dcs-icon-circle">
+          <i class="fa-solid fa-location-dot"></i>
+        </span>
+        <div>
+          <strong>ADDRESS</strong>
+          <p>
+            Noida<br>
+            Uttar Pradesh
+          </p>
+          
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+
+  <!-- Bottom -->
+  <div class="dcs-footer-bottom">
+  © 2025  Cab Services. All Rights Reserved. |
+  
+</div>
+
+
+<button id="scrollTopBtn" class="dcs-scroll-top" aria-label="Scroll to top">
+  <i class="fas fa-arrow-up"></i>
+</button>
+
+
+
+</footer>
+
+
+<!-- topbar -->
+<script>
+const texts = [
+  "Affordable outstation rides near you",
+  "24/7 cab services",
+  "One way and roundtrip cabs",
+  "Enjoy 20% off"
+];
+
+let i = 0;
+const el = document.getElementById("dcs-topbar-text");
+
+setInterval(() => {
+  el.style.opacity = "0";
+  el.style.transform = "translateY(-6px)";
+  setTimeout(() => {
+    i = (i + 1) % texts.length;
+    el.textContent = texts[i];
+    el.style.opacity = "1";
+    el.style.transform = "translateY(0)";
+  }, 300);
+}, 3000);
+
+// mobile menu
+document.getElementById("dcsToggle").onclick = () => {
+  document.getElementById("dcsNav").classList.toggle("active");
+};
+
+</script>
+
+<!-- feedback modal -->
+
+<script>
+const modal = document.getElementById("feedbackModal");
+const openBtn = document.getElementById("openFeedback");
+const closeBtn = document.getElementById("closeFeedback");
+
+openBtn.onclick = () => {
+  modal.classList.add("active");
+};
+
+closeBtn.onclick = () => {
+  modal.classList.remove("active");
+};
+
+window.onclick = (e) => {
+  if(e.target === modal){
+    modal.classList.remove("active");
+  }
+};
+</script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  const bookingModal = document.getElementById("bookingModal");
+  const openButtons = document.querySelectorAll(".openBookingModal");
+  const closeBtn = document.getElementById("closeBooking");
+
+  // OPEN MODAL (all buttons)
+  openButtons.forEach(btn => {
+    btn.addEventListener("click", function (e) {
+      e.preventDefault();
+      bookingModal.classList.add("active");
+    });
+  });
+
+  // CLOSE MODAL (cross)
+  closeBtn.addEventListener("click", function () {
+    bookingModal.classList.remove("active");
+  });
+
+  // CLOSE MODAL (click outside box)
+  bookingModal.addEventListener("click", function (e) {
+    if (e.target === bookingModal || e.target.classList.contains("booking-overlay")) {
+      bookingModal.classList.remove("active");
+    }
+  });
+
+});
+</script>
+
+<!-- fare section -->
+ <script>
+
+document.addEventListener("DOMContentLoaded", function(){
+
+  const tourButtons = document.querySelectorAll(".tour-btn");
+
+  tourButtons.forEach(btn => {
+    btn.addEventListener("click", function(){
+
+      // Remove active from all
+      tourButtons.forEach(b => b.classList.remove("active"));
+
+      // Add active to clicked
+      this.classList.add("active");
+
+      // Yaha future me alag data load kar sakte ho
+      // Abhi same 4 cards hi dikh rahe hain
+
+    });
+  });
+
+});
+
+    const fareButtons = document.querySelectorAll(".openBookingModal");
+
+fareButtons.forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.getElementById("bookingModal").classList.add("active");
+  });
+});
+
+</script>
+
+<!-- cab service -->
+<script>
+document.addEventListener("DOMContentLoaded", function(){
+
+  const modal = document.getElementById("bookingModal");
+  const buttons = document.querySelectorAll(".openBookingModal");
+
+  buttons.forEach(btn => {
+    btn.addEventListener("click", () => {
+      modal.classList.add("active");
+    });
+  });
+
+});
+</script>
+
+<!-- our reach -->
+
+<script>
+document.addEventListener("DOMContentLoaded", function(){
+
+  const modal = document.getElementById("bookingModal");
+  const cards = document.querySelectorAll(".openBookingModal");
+
+  cards.forEach(card => {
+    card.addEventListener("click", () => {
+      modal.classList.add("active");
+    });
+  });
+
+});
+</script>
+
+<!-- testimonial -->
+
+<script>
+let index = 0;
+const track = document.getElementById("testimonialTrack");
+const dots = document.querySelectorAll(".dot");
+
+function updateSlider() {
+  const cardWidth = document.querySelector(".testimonial-card").offsetWidth + 24;
+  track.style.transform = `translateX(-${index * cardWidth}px)`;
+
+  dots.forEach(d => d.classList.remove("active"));
+  dots[index].classList.add("active");
+}
+
+dots.forEach((dot, i) => {
+  dot.addEventListener("click", () => {
+    index = i;
+    updateSlider();
+  });
+});
+
+setInterval(() => {
+  index = (index + 1) % dots.length;
+  updateSlider();
+}, 4000);
+</script>
+
+
+
+
+
+
+<!-- scroll to top -->
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+
+  const scrollBtn = document.getElementById("scrollTopBtn");
+
+  if (!scrollBtn) return;
+
+  window.addEventListener("scroll", () => {
+    scrollBtn.classList.toggle("show", window.scrollY > 300);
+  });
+
+  scrollBtn.addEventListener("click", (e) => {
+    e.preventDefault();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+
+});
+</script>
+
+
+</body>
+</html>
